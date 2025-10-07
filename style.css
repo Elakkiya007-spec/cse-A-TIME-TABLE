@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Table Example</title>
+</head>
+<body>
+  <h2>Student Details</h2>
+  <table >
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Elakkiya</td>
+      <td>20</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td>Ravi</td>
+      <td>21</td>
+      <td>B+</td>
+    </tr>
+  </table>
+</body>
+</html>
